@@ -105,6 +105,7 @@ Verification does the following:
 
 - The sequence length gets baked into the exported model. HF exporters provides for variable sequence lengths, but we run into this issue https://github.com/apple/coremltools/issues/1763
   - needs to be exposed as a cli param
+- try https://github.com/k06a/macpow instead of `asitop`
 
 ### NOTE re asitop logs
 
